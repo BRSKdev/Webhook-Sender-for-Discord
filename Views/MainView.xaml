@@ -1,0 +1,60 @@
+﻿<UserControl x:Class="Webhook_Sender.Views.MainView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             mc:Ignorable="d"
+             Background="Transparent">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,12">
+            <Image Source="/Assets/icon.png"
+                   Stretch="Uniform"
+                   RenderOptions.BitmapScalingMode="HighQuality"
+                   Height="70"/>
+            <Label Content="WEBHOOK SENDER"
+                   VerticalAlignment="Center"
+                   FontFamily="Segoe UI"
+                   FontWeight="UltraLight"
+                   FontSize="16"
+                   Margin="10,0,0,0"/>
+        </StackPanel>
+
+        <ComboBox Grid.Row="1"
+                  x:Name="WebhookDropdown"
+                  Margin="0 0 0 8"
+                  materialDesign:HintAssist.Hint="Select Webhook"/>
+
+        <TextBox Grid.Row="2" Margin="0,0,0,8"
+                 materialDesign:HintAssist.Hint="Username (optional)"
+                 x:Name="WxUsername"/>
+
+        <TextBox Grid.Row="3" Margin="0,0,0,8"
+                 materialDesign:HintAssist.Hint="Avatar URL (optional)"
+                 x:Name="WxAvatarURL"/>
+
+        <TextBox Grid.Row="4" AcceptsReturn="True" TextWrapping="Wrap"
+                 VerticalScrollBarVisibility="Auto" Padding="4"
+                 materialDesign:HintAssist.Hint="Type in your message"
+                 x:Name="WxMessage"/>
+
+        <Button Grid.Row="5" Height="40" Margin="0,12,0,0"
+                Style="{StaticResource MaterialDesignRaisedDarkButton}"
+                Click="SendButton_Click">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <materialDesign:PackIcon Kind="Send" Width="18" Height="18" Margin="0,0,8,0"/>
+                <TextBlock Text="SEND MESSAGE"/>
+            </StackPanel>
+        </Button>
+    </Grid>
+</UserControl>
