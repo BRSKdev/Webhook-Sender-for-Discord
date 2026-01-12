@@ -1,92 +1,114 @@
-﻿Webhook Sender for Discord
+﻿# Discord Webhook Sender
 
-A modern Windows desktop application for sending Discord webhook messages.
-Built with WPF (.NET) and MaterialDesignInXAML.
+> Send messages to Discord like a pro. No bot required.
 
+A sleek, modern Windows desktop application for sending Discord webhook messages.  
+Built with **WPF (.NET)** and **MaterialDesignInXAML**.
 
-FEATURES
---------
+---
 
-- Send Discord webhook messages with:
-  - Custom username
-  - Custom avatar URL
-- Manage multiple webhooks:
+## 🔥 Features
+
+- Send Discord webhook messages
+- Custom username
+- Custom avatar URL
+- Manage multiple webhooks effortlessly:
   - Add named webhooks
   - Remove webhooks
-  - Automatically saved between restarts
-- Select webhook from a dropdown before sending
+  - Auto-saved between restarts
+- Dropdown selection for quick webhook choice
 - Clean, modern UI with custom title bar
-- No Discord bot token required
+- No Discord bot token required — full control, zero hassle
 
+---
 
-REQUIREMENTS
-------------
+## ⚡ Requirements
 
 - Windows 10 / 11
 - .NET Desktop Runtime (matching the target framework)
-- Visual Studio 2022 (recommended)
+- Visual Studio 2022 (recommended) or .NET SDK for CLI
 
+---
 
-BUILD & RUN
------------
+## 🚀 Build & Run
+
+Option A: Visual Studio
 
 1. Clone the repository:
+```bash
+git clone https://github.com/BRSKdev/Webhook-Sender-for-Discord.git
+```
+2. Open Visual Studio
+3. Choose the `.csproj` file in the project folder
+4. Visual Studio will create a temporary Solution automatically
+5. Press Run
 
-   git clone https://github.com/YOUR_USERNAME/webhook-sender.git
+Option B: Command Line / .NET CLI
 
-2. Open the solution in Visual Studio
-3. Press Run
+1. Clone the repository:
+```
+git clone https://github.com/BRSKdev/Webhook-Sender-for-Discord.git
+```
+2. Open terminal and navigate to the project folder:
+```bash
+cd Webhook-Sender-for-Discord
+```
+3. Build and run:
+```bash
+dotnet build
+dotnet run
+```
 
+---
 
-USAGE
------
+## 💡 Usage
 
 Main View:
-- Select a webhook from the dropdown
-- (Optional) Enter a username and avatar URL
-- Type your message
-- Click "Send Message"
+
+1. Select a webhook from the dropdown  
+2. (Optional) Enter a username and avatar URL  
+3. Type your message  
+4. Click "Send Message"
 
 Edit View:
-- Add new webhooks by name and URL
-- Remove existing webhooks
-- Changes are saved automatically and applied instantly
 
+- Add new webhooks by name and URL  
+- Remove existing webhooks  
+- Changes are saved automatically
 
-DATA STORAGE
-------------
+---
+
+## 💾 Data Storage
 
 Webhook configurations are stored locally in:
 
-webhooks.json
+```bash
+C:\Users\...\AppData\Roaming\BRSK\WebhookSender\webhooks.json
+```
 
-The file is created automatically in the application directory.
-No data is sent anywhere except to the selected Discord webhook.
+---
 
+## 🛠 Tech Stack
 
-TECH STACK
-----------
+- C# (.NET / WPF)  
+- MaterialDesignInXAML  
+- Newtonsoft.Json
 
-- C# (.NET / WPF)
-- MaterialDesignInXAML
-- System.Text.Json
+---
 
+## 🔒 Security Note
 
-SECURITY NOTE
--------------
+Discord webhooks grant direct access to a channel.  
+Never share webhook URLs publicly.
 
-Discord webhooks grant direct access to a channel.
-Do NOT share webhook URLs publicly.
+---
 
+## 📜 License
 
-LICENSE
--------
+MIT License — free to use, modify, and distribute.
 
-MIT License
-Free to use, modify and distribute.
+---
 
-
-AUTHOR
-------
+## 👤 Author
 
 BRSK Developer
