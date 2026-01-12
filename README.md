@@ -103,6 +103,10 @@ Never share webhook URLs publicly.
 
 ---
 
+![Alt-Text](Assets/Screenshot.png "Screenshot")
+
+---
+
 ## 📜 License
 
 MIT License — free to use, modify, and distribute.
